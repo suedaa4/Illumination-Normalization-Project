@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ﻿# Illumination Normalization Project
 
 Illumination normalization ($f(x,y) = i(x,y) \times r(x,y)$, $r = f/i$, $\ln r = \ln f - \ln i$), sampling, and quantization experiments on fabric imagery, accompanied by an interactive Streamlit interface for advertising/catalog quality inspection.
@@ -10,3 +11,9 @@ Illumination normalization ($f(x,y) = i(x,y) \times r(x,y)$, $r = f/i$, $\ln r =
 - `net_paneller_saten_triko.py`: Generates higher-contrast sampling/quantization levels and zoomed detail panels.
 - `app.py`: Interactive Streamlit application for live sliders and advertising/catalog shot inspection.
 - `cikti_saten/` & `cikti_kumas2/`: Generated grayscale, sampling, quantization, normalization, and panel images.
+=======
+# Illumination-Normalization-Project
+
+Asiye Nur Tumanbey - 210212020
+Sueda Yaşar - 220218033
+>>>>>>> e3f5da01e368472fb3b52a3b75d0f37073158023
