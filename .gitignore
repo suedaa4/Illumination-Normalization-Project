@@ -1,6 +1,9 @@
-﻿__pycache__/
+__pycache__/
 *.py[cod]
 *$py.class
 .venv/
 venv/
-.streamlit/
+.pytest_cache/
+.streamlit/secrets.toml
+.claude/
+.env
